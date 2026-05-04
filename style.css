@@ -1,0 +1,49 @@
+body {
+  background: #fcdede;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  cursor: pointer;
+}
+
+.envelope {
+  position: relative;
+  width: 250px;
+  height: 150px;
+  background: #f08080;
+  overflow: hidden;
+}
+
+.flap {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #e06666;
+  transform-origin: top;
+  transition: 0.5s;
+}
+
+.letter {
+  position: absolute;
+  width: 90%;
+  height: 120px;
+  background: #fff;
+  top: 100%;
+  left: 5%;
+  text-align: center;
+  padding: 10px;
+  transition: 0.5s;
+}
+
+.envelope.open .flap {
+  transform: rotateX(180deg);
+}
+
+.envelope.open .letter {
+  top: 10px;
+}
